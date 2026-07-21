@@ -41,7 +41,11 @@ public class AssetOverwriteProcessor : AssetPostprocessor
         // 创建一个虚拟文件以加速
         // 删除文件会导致出错
         if (assetImporter is TextureImporter)
-            WriteAndCopyTime(assetPath, new Texture2D(1, 1).EncodeToPNG()); // 扩展名应该与png固定
+        {
+            var tmpTex = new Texture2D(1, 1);
+            WriteAndCopyTime(assetPath, tmpTex.EncodeToPNG()); // 扩展名应该与png固定
+            Object.DestroyImmediate(tmpTex);
+        }
 
         if (assetPath.EndsWith(".obj", System.StringComparison.OrdinalIgnoreCase))
             WriteAndCopyTime(assetPath, new byte[] { });
