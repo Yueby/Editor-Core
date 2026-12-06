@@ -21,7 +21,6 @@ com.template.package/
 │   └── workflows/      # GitHub Actions
 ├── package.json        # Package manifest
 ├── README.md           # Package documentation
-├── CHANGELOG.md        # Version history
 └── LICENSE            # MIT license
 ```
 
@@ -69,7 +68,6 @@ com.template.package/
 2. **Documentation**
    - API documentation → `Documentation~/`
    - Update README.md
-   - Maintain CHANGELOG.md
 
 3. **Release Process**
    - Update version in package.json
