@@ -9,7 +9,7 @@ namespace Yueby
 {
     public class RemoveAvatarComponent : UnityEditor.Editor
     {
-        [MenuItem("Tools/YuebyTools/VRChat/Remove PhysBones In Scene")]
+        [MenuItem("Tools/YuebyTools/PhysBone/Remove PhysBones In Scene", false, 3)]
         public static void StartRemove()
         {
             ModalEditorWindow.ShowTip("Are you sure to remove PhysBones in scene?", onOk: () =>

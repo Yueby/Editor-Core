@@ -84,7 +84,7 @@ namespace Yueby
         private int visibleEndIndex;
         private int columnCount;
 
-        [MenuItem("Tools/YuebyTools/Utils/Builtin Resource Viewer", false, 1)]
+        [MenuItem("Tools/YuebyTools/Utils/Builtin Resource Viewer", false, 41)]
         static void Init()
         {
             UnityBuiltinResourceViewer window = GetWindow<UnityBuiltinResourceViewer>();
